@@ -29,6 +29,39 @@ Complete these tasks using Copilot Chat to help you:
 - [ ] Preview your Markdown to verify it looks correct
 - [ ] Create your AI collaboration summary using the template provided
 
+## Suggested workflow
+
+Follow this order to get the most out of the assignment:
+
+1. **Explore the setup files first**
+   - Read `.github/copilot-instructions.md` to understand how Copilot has been customized
+   - Glance at `.vscode/settings.json` to see what workspace settings are active
+   - Review `learn-dotfiles.md` to understand why these hidden files matter
+
+2. **Learn the tools**
+   - Read `learn-vscode-extensions.md` if you need help installing extensions
+   - Read `learn-specstory.md` to understand how your conversations are being saved
+
+3. **Study Markdown syntax**
+   - Open `learn-markdown.md` and read through the examples
+   - Open a preview pane side-by-side to see how the syntax renders
+   - Ask Copilot to explain anything that is unclear
+
+4. **Complete your about-me page**
+   - Open `about-me.md` and read the template prompts
+   - Fill in each section using Markdown formatting
+   - Preview often to check your work
+   - Ask Copilot for help when you get stuck
+
+5. **Write your reflection**
+   - Open the `.specstory/history/` folder and review your conversations
+   - Copy `ai-collaboration-summary-template.md` to a new file
+   - Fill in the template based on your most helpful interactions
+
+6. **Final check**
+   - Preview all your Markdown files one more time
+   - Make sure your repository is ready to submit
+
 ## How to preview Markdown
 
 To see how your Markdown will look when rendered:
@@ -38,14 +71,29 @@ To see how your Markdown will look when rendered:
 | Open preview      | Cmd+Shift+V  | Ctrl+Shift+V     |
 | Side-by-side view | Cmd+K V      | Ctrl+K V         |
 
+**Easiest method**: Right-click on any `.md` file in the Explorer sidebar and select **Open Preview**.
+
 ## Files in this repository
 
 | File                                   | Purpose                              |
 | -------------------------------------- | ------------------------------------ |
 | `.github/copilot-instructions.md`      | Customizes how Copilot responds      |
+| `.vscode/settings.json`                | Workspace settings for this project  |
+| `.vscode/extensions.json`              | Recommended VS Code extensions       |
 | `learn-markdown.md`                    | Markdown syntax examples to study    |
+| `learn-vscode-extensions.md`           | How to install VS Code extensions    |
+| `learn-specstory.md`                   | Quick guide to SpecStory             |
+| `learn-dotfiles.md`                    | Dotfiles and .gitignore explained    |
 | `about-me.md`                          | Template for you to complete         |
 | `ai-collaboration-summary-template.md` | Template for your reflection summary |
+
+## About the .vscode folder
+
+The `.vscode` folder contains configuration that makes VS Code work better for this project:
+
+- **settings.json**: Enables word wrap so long lines are easier to read, turns on auto-save so you do not lose work, and configures Markdown-specific editor behavior.
+
+- **extensions.json**: Lists recommended extensions. When you open this folder in VS Code, you may see a prompt asking if you want to install recommended extensions. Click "Install" to add GitHub Copilot, GitHub Copilot Chat, and SpecStory if you do not already have them.
 
 ## Deliverables
 
