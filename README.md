@@ -54,7 +54,7 @@ Follow this order to get the most out of the assignment:
    - Ask Copilot for help when you get stuck
 
 5. **Write your reflection**
-   - Open the `.specstory/history/` folder and review your conversations
+   - Open the `.specstory/history/` folder and review your conversations (right-click files → **Open Preview** for easier reading)
    - Copy `ai-collaboration-summary-template.md` to a new file
    - Fill in the template based on your most helpful interactions
 

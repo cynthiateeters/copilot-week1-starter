@@ -32,9 +32,31 @@ Each file is named with the date and time of the conversation.
 1. In VS Code, open the file explorer (folder icon in Activity Bar)
 2. Look for the `.specstory` folder
 3. Open the `history` folder inside it
-4. Click any `.md` file to read that conversation
+4. Right-click any `.md` file and select **Open Preview**
 
 **Note**: The `.specstory` folder starts with a dot, which means it is hidden by default on Mac and Linux. VS Code shows it anyway.
+
+## Reading history in preview mode
+
+History files are Markdown, so they look much better in preview:
+
+1. Right-click the history file in the explorer
+2. Select **Open Preview**
+3. The conversation will display with clean formatting
+
+**Tip:** You can also press `Cmd+Shift+V` (Mac) or `Ctrl+Shift+V` (Windows) to toggle preview.
+
+## What you'll see in a history file
+
+Each exchange follows this pattern:
+
+- **Your prompt** appears after `_**User (timestamp)**_`
+- **Copilot's response** appears after `_**Agent (model copilot/auto)**_`
+- A horizontal line (`---`) separates each exchange
+
+**See an example:** [HAP's Markdown learning session](https://gist.github.com/cynthiateeters/ade9da5a5796457a3385b460f3f227b5) shows what a clean history file looks like.
+
+When copying prompts for your collaboration summary, look for the `_**User**_` sections—those contain exactly what you typed.
 
 ## Privacy
 
